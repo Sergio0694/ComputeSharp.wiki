@@ -11,3 +11,18 @@ Since an image is worth a thousand words, here's a screenshot of one of the pixe
 The sample app is available in the Microsoft Store, showcasing several pixel shaders all powered by **ComputeSharp**!
 
 <a href="https://www.microsoft.com/store/apps/9PDC095X3PKV"><img src="https://developer.microsoft.com/en-us/store/badges/images/English_get-it-from-MS.png" alt="Get it from Microsoft" width='280' /></a>
+
+## Requirements 📐
+
+Building and running **ComputeSharp** from the .NET solution filter has the following prerequisites:
+- Visual Studio 2022
+- .NET 6 SDK
+- .NET Core 3.1 SDK
+- .NET Framework 4.7.2 targeting pack
+- Windows x64 or ARM64
+
+Additionally, in order to also build and run all UWP and WinUI 3 projects, these components need to be installed:
+
+- UWP development workload
+- Windows 10 SDKs 17763 and 19041
+- Windows App SDK extension for VS2022
