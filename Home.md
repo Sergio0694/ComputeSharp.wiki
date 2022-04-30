@@ -6,7 +6,7 @@
 
 Since an image is worth a thousand words, here's a screenshot of one of the pixel shaders (originally from [shadertoy.com](https://www.shadertoy.com/)), ported from GLSL to C# and running with **ComputeSharp** in a WinUI 3 sample app. You can use this library to create all sorts of things from scientific simulations, to animated backgrounds, audio visualizers and more! 🙌
 
-![image](https://user-images.githubusercontent.com/10199417/166105346-cdabcdf8-04f2-47b1-a5c5-bf59b49b6ee1.png)
+<img src="https://user-images.githubusercontent.com/10199417/166105346-cdabcdf8-04f2-47b1-a5c5-bf59b49b6ee1.png" width='800' />
 
 ## Try out the sample app!
 
