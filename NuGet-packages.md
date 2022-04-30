@@ -15,3 +15,7 @@ To install **ComputeSharp**, run the following command in the **Package Manager 
 ```
 Install-Package ComputeSharp
 ```
+
+Alternatively, use the NuGet package manager wizard in Visual Studio or your IDE of choice.
+
+More details available [here](https://www.nuget.org/packages/ComputeSharp/).
