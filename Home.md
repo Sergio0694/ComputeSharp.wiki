@@ -4,9 +4,9 @@
 
 ## What can it actually do?
 
-Since a video is worth a thousand words, here's a showcase of some pixel shaders (originally from [shadertoy.com](https://www.shadertoy.com/)), ported from GLSL to C# and running with **ComputeSharp** in a WinUI 3 sample app. You can use this library to create all sorts of things from scientific simulations, to animated backgrounds, audio visualizers and more! 🙌
+Since an image is worth a thousand words, here's a screenshot of one of the pixel shaders (originally from [shadertoy.com](https://www.shadertoy.com/)), ported from GLSL to C# and running with **ComputeSharp** in a WinUI 3 sample app. You can use this library to create all sorts of things from scientific simulations, to animated backgrounds, audio visualizers and more! 🙌
 
-https://user-images.githubusercontent.com/10199417/126792509-c11feb11-a609-4fab-86b3-426d43df6d90.mp4
+![image](https://user-images.githubusercontent.com/10199417/166105346-cdabcdf8-04f2-47b1-a5c5-bf59b49b6ee1.png)
 
 ## Try out the sample app!
 
