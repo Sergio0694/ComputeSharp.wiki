@@ -15,8 +15,8 @@ The sample app is available in the Microsoft Store, showcasing several pixel sha
 ## Requirements 📐
 
 Building and running **ComputeSharp** from the .NET solution filter has the following prerequisites:
-- Visual Studio 2022
-- .NET 6 SDK
+- Visual Studio 2022 17.4
+- .NET 7 SDK
 - .NET Core 3.1 SDK
 - .NET Framework 4.7.2 targeting pack
 - Windows x64 or ARM64
