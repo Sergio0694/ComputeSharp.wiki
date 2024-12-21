@@ -15,10 +15,12 @@ The sample app is available in the Microsoft Store, showcasing several pixel sha
 ## Requirements 📐
 
 Building and running **ComputeSharp** from the .NET solution filter has the following prerequisites:
-- Visual Studio 2022 17.8 (or just the .NET 8 SDK)
+- Visual Studio 2022 17.12 (or just the .NET 9 SDK)
 - Windows x64 or ARM64
 
-Additionally, in order to also build and run all WinUI 3 projects, these components need to be installed:
+Additionally, in order to also build and run all UWP and WinUI 3 projects, these components need to be installed:
 
+- Windows 10 26100 SDK
 - Windows 10 22621 SDK
 - Windows App SDK extension for VS2022
+- [XamlStyler extension for VS2022](https://marketplace.visualstudio.com/items?itemName=TeamXavalon.XAMLStyler2022)
